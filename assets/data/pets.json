@@ -1,0 +1,10 @@
+[
+  {"id": "pet_slime_green", "name": "Green Slime", "baseAttack": 5, "baseHealth": 20, "attackGrowth": 3, "healthGrowth": 10},
+  {"id": "pet_bunny", "name": "Forest Bunny", "baseAttack": 4, "baseHealth": 25, "attackGrowth": 2, "healthGrowth": 12},
+  {"id": "pet_fox", "name": "Desert Fox", "baseAttack": 8, "baseHealth": 30, "attackGrowth": 5, "healthGrowth": 15},
+  {"id": "pet_wolf", "name": "Shadow Wolf", "baseAttack": 10, "baseHealth": 35, "attackGrowth": 6, "healthGrowth": 18},
+  {"id": "pet_dragon", "name": "Baby Dragon", "baseAttack": 15, "baseHealth": 50, "attackGrowth": 10, "healthGrowth": 25},
+  {"id": "pet_phoenix", "name": "Phoenix Chick", "baseAttack": 12, "baseHealth": 45, "attackGrowth": 8, "healthGrowth": 22},
+  {"id": "pet_unicorn", "name": "Unicorn Foal", "baseAttack": 18, "baseHealth": 60, "attackGrowth": 12, "healthGrowth": 30},
+  {"id": "pet_griffin", "name": "Griffin Cub", "baseAttack": 20, "baseHealth": 55, "attackGrowth": 14, "healthGrowth": 28}
+]

@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Forest Realm", "theme": "forest", "bossId": 1, "tilesToBoss": 50, "eggTypes": ["egg_common"], "colorTop": "#4CAF50", "colorBottom": "#1B5E20"},
+  {"id": 2, "name": "Desert Dunes", "theme": "desert", "bossId": 2, "tilesToBoss": 60, "eggTypes": ["egg_common", "egg_uncommon"], "colorTop": "#FFD54F", "colorBottom": "#E65100"},
+  {"id": 3, "name": "Frozen Peaks", "theme": "ice", "bossId": 3, "tilesToBoss": 70, "eggTypes": ["egg_common", "egg_uncommon", "egg_rare"], "colorTop": "#B3E5FC", "colorBottom": "#0D47A1"},
+  {"id": 4, "name": "Volcanic Depths", "theme": "volcano", "bossId": 4, "tilesToBoss": 80, "eggTypes": ["egg_uncommon", "egg_rare", "egg_epic"], "colorTop": "#FF8A65", "colorBottom": "#B71C1C"},
+  {"id": 5, "name": "Celestial Void", "theme": "celestial", "bossId": 5, "tilesToBoss": 100, "eggTypes": ["egg_rare", "egg_epic"], "colorTop": "#CE93D8", "colorBottom": "#1A237E"}
+]

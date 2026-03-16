@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Forest Guardian", "worldId": 1, "hp": 100, "attack": 8, "rewardCoins": 50, "rewardEgg": "egg_uncommon"},
+  {"id": 2, "name": "Desert Golem", "worldId": 2, "hp": 250, "attack": 15, "rewardCoins": 100, "rewardEgg": "egg_rare"},
+  {"id": 3, "name": "Frost Wyrm", "worldId": 3, "hp": 500, "attack": 25, "rewardCoins": 200, "rewardEgg": "egg_rare"},
+  {"id": 4, "name": "Magma Titan", "worldId": 4, "hp": 1000, "attack": 40, "rewardCoins": 400, "rewardEgg": "egg_epic"},
+  {"id": 5, "name": "Void Emperor", "worldId": 5, "hp": 2000, "attack": 60, "rewardCoins": 800, "rewardEgg": "egg_epic"}
+]

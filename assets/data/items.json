@@ -1,0 +1,3 @@
+[
+  {"id": "item_speed_boost", "name": "Speed Boost", "description": "Temporarily increases scroll speed", "effect": "scroll_speed_x2_30s", "icon": "speed_boost.png"}
+]
