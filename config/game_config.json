@@ -1,0 +1,144 @@
+{
+  "maps": [
+    {
+      "id": "meadow",
+      "name": "Łąka Startowa",
+      "size": [800, 600],
+      "bg_color": "#7ec850",
+      "features": ["grass", "flowers", "path"],
+      "tier": 1
+    },
+    {
+      "id": "forest",
+      "name": "Mroczny Las",
+      "size": [800, 600],
+      "bg_color": "#2d5a27",
+      "features": ["trees", "mushrooms", "fog"],
+      "tier": 2
+    },
+    {
+      "id": "volcano",
+      "name": "Wulkan Ognia",
+      "size": [800, 600],
+      "bg_color": "#8b2500",
+      "features": ["lava", "rocks", "fire"],
+      "tier": 3
+    },
+    {
+      "id": "crystal_cave",
+      "name": "Kryształowa Jaskinia",
+      "size": [800, 600],
+      "bg_color": "#1a0a3e",
+      "features": ["crystals", "glow", "stalactites"],
+      "tier": 4
+    },
+    {
+      "id": "sky_island",
+      "name": "Niebiańska Wyspa",
+      "size": [800, 600],
+      "bg_color": "#87ceeb",
+      "features": ["clouds", "rainbow", "stars"],
+      "tier": 5
+    }
+  ],
+  "pets": [
+    {
+      "id": "slime",
+      "name": "Glutek",
+      "rarity": "common",
+      "color": "#44cc44",
+      "shape": "blob",
+      "size": 64
+    },
+    {
+      "id": "fire_fox",
+      "name": "Ognisty Lis",
+      "rarity": "uncommon",
+      "color": "#ff6600",
+      "shape": "fox",
+      "size": 64
+    },
+    {
+      "id": "ice_cat",
+      "name": "Lodowy Kot",
+      "rarity": "rare",
+      "color": "#66ccff",
+      "shape": "cat",
+      "size": 64
+    },
+    {
+      "id": "shadow_wolf",
+      "name": "Cienisty Wilk",
+      "rarity": "epic",
+      "color": "#6633cc",
+      "shape": "wolf",
+      "size": 64
+    },
+    {
+      "id": "dragon",
+      "name": "Złoty Smok",
+      "rarity": "legendary",
+      "color": "#ffd700",
+      "shape": "dragon",
+      "size": 64
+    },
+    {
+      "id": "phoenix",
+      "name": "Feniks",
+      "rarity": "mythic",
+      "color": "#ff3366",
+      "shape": "bird",
+      "size": 64
+    }
+  ],
+  "eggs": [
+    {
+      "id": "basic_egg",
+      "name": "Zwykłe Jajko",
+      "color": "#cccccc",
+      "pattern": "plain",
+      "pets": ["slime"],
+      "size": 96
+    },
+    {
+      "id": "forest_egg",
+      "name": "Leśne Jajko",
+      "color": "#33aa33",
+      "pattern": "leaves",
+      "pets": ["slime", "fire_fox"],
+      "size": 96
+    },
+    {
+      "id": "fire_egg",
+      "name": "Ogniste Jajko",
+      "color": "#ff4400",
+      "pattern": "flames",
+      "pets": ["fire_fox", "ice_cat"],
+      "size": 96
+    },
+    {
+      "id": "mystic_egg",
+      "name": "Mistyczne Jajko",
+      "color": "#9933ff",
+      "pattern": "stars",
+      "pets": ["ice_cat", "shadow_wolf"],
+      "size": 96
+    },
+    {
+      "id": "legendary_egg",
+      "name": "Legendarne Jajko",
+      "color": "#ffd700",
+      "pattern": "golden",
+      "pets": ["shadow_wolf", "dragon", "phoenix"],
+      "size": 96
+    }
+  ],
+  "rarities": {
+    "common":    { "color": "#aaaaaa", "glow": false, "particles": 0 },
+    "uncommon":  { "color": "#44cc44", "glow": false, "particles": 3 },
+    "rare":      { "color": "#3399ff", "glow": true,  "particles": 5 },
+    "epic":      { "color": "#aa44ff", "glow": true,  "particles": 8 },
+    "legendary": { "color": "#ffaa00", "glow": true,  "particles": 12 },
+    "mythic":    { "color": "#ff3366", "glow": true,  "particles": 20 }
+  }
+}
